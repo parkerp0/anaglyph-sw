@@ -46,11 +46,11 @@ char rx_descripters[8*128];
 char tx_descripters[8*128];
 // Main function. Initializes the devices and configures VDMA
 int main() {
-	frameCount = 0;
-	camera_config_init(&camera_config);
-	fmc_imageon_enable(&camera_config);
+//	frameCount = 0;
+//	camera_config_init(&camera_config);
+//	fmc_imageon_enable(&camera_config);
 	ethernet_enable();
-	camera_loop(&camera_config);
+//	camera_loop(&camera_config);
 
 	return 0;
 }
@@ -167,10 +167,10 @@ void ethernet_enable() {
 	uint32_t rx_qbar = (u32)&rx_descripters << 2;
 	Xil_Out32((XPS_GEM0_BASEADDR) + (0x18), (rx_qbar));
 	//Fill the addresses of the allocated buffers in the buffer descriptors (bits 31-2, Word 0)
-	int next = 2;
+	int next = 0;
 	for(int i = 0; i < sizeof(buffers); i+=1600) {
 		uint32_t buff_q_bar = (u32)(&buffers + i) << 2;
-		memset(&rx_descripters + next, buff_q_bar, sizeof(int));
+		*(&rx_descripters + next) = buff_q_bar;
 		next+=8;
 	}
 	//Write the base address of this buffer descriptor list to the gem.rx_qbar register
@@ -190,39 +190,53 @@ void ethernet_enable() {
 
 
 	//Enable the Controller
+	long destination = 0x000A35000002;
+	long source = 0x000A35000001;
+	short length = 0x0001;
+	uint32_t data = 0xFF;
+	memcpy(&buffers, &destination, sizeof(long));
+	memcpy(&buffers[6], &source, sizeof(long));
+	memcpy(&buffers[12], &length, sizeof(short));
+	memcpy(&buffers[14], &data, sizeof(int));
+//	memset(buffers, 0x000A35000002000A350000010001FFU, 15*sizeof(char)); //Write the Ethernet frame data in the allocated buffers. DOES NOT HAVE ETHERNET METADATA
+//	memset(tx_descripters, &buffers, sizeof(int)); //Allocate buffer descriptor(s) for the Ethernet frame buffers. This involves setting bits 0-31 in the buffer descriptor word 0 with the address of the buffer.
+	memset(&tx_descripters[3], 15*sizeof(char), sizeof(short)); //Allocate buffer descriptor(s) for the Ethernet frame buffers. This involves setting bits 0-13 in word 1 with the length of the buffer to be transmitted.
+	memset(&tx_descripters[7], 0x00, sizeof(char));  //Clear the used bit (bit 31) in the word 1 of the allocated buffer descriptors.
+
 	Xil_Out32((XPS_GEM0_BASEADDR) + (0x00), (0x8));         //Enable the Transmitter. Write a 1 to the gem.net_ctrl[tx_en] register.
-	Xil_Out32((XPS_GEM0_BASEADDR) + (0x00), (0x4));         //Enable the Receiver. Write a 1 to the gem.net_ctrl[rx_en] register
+	Xil_Out32((XPS_GEM0_BASEADDR) + (0x00), (0x4));         //Enable the Receiver. Write a 1 to the gem.net_ctrl[rx_en] register.
+
 }
 
 //Making the camera
 void cameraInterface() {
-	int displayFrame = frameCount -1;
-	while(((swts & 0x00000001) == +1) &&  frameCount > 0){
-		for(int i=0; i < topRight; i++){
-			pMM2S_Mem[i+52] = frameStore[displayFrame][i];
-		}
-		if(btns & 0x00000004){
-
-			displayFrame--;
-			if(displayFrame < 0)displayFrame = frameCount -1;
-		}else if(btns & 0x00000008){
-			displayFrame++;
-			if(displayFrame == frameCount)displayFrame = 0;
-		}
-
-	}
-	if(btns & 0x00000001){
-		for(int i=0; i < topRight; i++){
-			frameStore[frameCount][i] = pS2MM_Mem[i];
-		}
-		for(int j=0; j < 24; j++){
-			for(int i=0; i < topRight; i++){
-				pMM2S_Mem[i+52] = frameStore[frameCount][i];
-			}
-		}
-		if(frameCount < 32)frameCount++;
-		else frameCount = 0;
-	}
+//	int displayFrame = frameCount -1;
+//	while(((swts & 0x00000001) == +1) &&  frameCount > 0){
+//		for(int i=0; i < topRight; i++){
+////			pMM2S_Mem[i+52] = frameStore[displayFrame][i];
+//		}
+//		if(btns & 0x00000004){
+//
+//			displayFrame--;
+//			if(displayFrame < 0)displayFrame = frameCount -1;
+//		}else if(btns & 0x00000008){
+//			displayFrame++;
+//			if(displayFrame == frameCount)displayFrame = 0;
+//		}
+//
+//	}
+//	if(btns & 0x00000001){
+//		for(int i=0; i < topRight; i++){
+////			frameStore[frameCount][i] = pS2MM_Mem[i];
+//		}
+//		for(int j=0; j < 24; j++){
+//			for(int i=0; i < topRight; i++){
+//				pMM2S_Mem[i+52] = frameStore[frameCount][i];
+//			}
+//		}
+//		if(frameCount < 32)frameCount++;
+//		else frameCount = 0;
+//	}
 
 
 }
