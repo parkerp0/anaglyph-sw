@@ -1,0 +1,6 @@
+timestamp=[2025-05-02 13:33:26], mode=WORKBENCH_START, duration=0:00:06.422, duration_ms=6422, data={}
+timestamp=[2025-05-02 13:33:27], mode=WORKBENCH_UI_INIT, duration=0:00:00.206, duration_ms=206, data={editors_count=0, platform_editors_count=0, projects_count=0, platform_projects_count=0, active_platform_editor=false, projects=}
+timestamp=[2025-05-02 13:33:29], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:01.489, duration_ms=1489, data={}
+timestamp=[2025-05-02 13:39:36], mode=WORKBENCH_START, duration=0:00:04.547, duration_ms=4547, data={}
+timestamp=[2025-05-02 13:39:37], mode=WORKBENCH_UI_INIT, duration=0:00:00.298, duration_ms=298, data={editors_count=1, platform_editors_count=0, projects_count=1, platform_projects_count=0, active_platform_editor=false, projects=RemoteSystemsTempFiles}
+timestamp=[2025-05-02 13:39:38], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:01.512, duration_ms=1512, data={}
