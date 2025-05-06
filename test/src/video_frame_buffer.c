@@ -120,11 +120,11 @@ int vfb_rx_setup(XAxiVdma *pAxiVdma, XAxiVdma_DmaSetup *pWriteCfg, Xuint32 uVide
 
 	// Get Video dimensions
 	video_height = vres_get_height( uVideoResolution );      // in lines
-	video_width  = vres_get_width ( uVideoResolution ) << 1; // in bytes
+	video_width  = vres_get_width ( uVideoResolution ) * 3; // in bytes
 
 	// Get Storage dimensions
 	storage_height = vres_get_height( uStorageResolution );      // in lines
-	storage_width  = vres_get_width ( uStorageResolution ) << 1; // in bytes
+	storage_width  = vres_get_width ( uStorageResolution )  * 3; // in bytes
 	storage_stride = storage_width;
 	storage_size   = storage_width * storage_height;
 	storage_offset = ((storage_height-video_height)>>1)*storage_width + ((storage_width-video_width)>>1);
@@ -189,11 +189,12 @@ int vfb_tx_setup(XAxiVdma *pAxiVdma, XAxiVdma_DmaSetup *pReadCfg, Xuint32 uVideo
 
 	// Get Video dimensions
 	video_height = vres_get_height( uVideoResolution );      // in lines
-	video_width  = vres_get_width ( uVideoResolution ) << 1; // in bytes
+	video_width  = vres_get_width ( uVideoResolution ) * 3; // in bytes
 
 	// Get Storage dimensions
 	storage_height = vres_get_height( uStorageResolution );      // in lines
-	storage_width  = vres_get_width ( uStorageResolution ) << 1; // in bytes
+	//storage_width  = vres_get_width ( uStorageResolution ) << 1; // in bytes
+	storage_width  = vres_get_width ( uStorageResolution ) * 3; // in bytes
 	storage_stride = storage_width;
 	storage_size   = storage_width * storage_height;
 	storage_offset = ((storage_height-video_height)>>1)*storage_width + ((storage_width-video_width)>>1);

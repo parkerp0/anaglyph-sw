@@ -194,9 +194,9 @@ int fmc_imageon_enable( camera_config_t *config )
       config->uBaseAddr_MEM_HdmiFrameBuffer,  // uMemAddr
       config->uNumFrames_HdmiFrameBuffer      // uNumFrames
       );
-   *((volatile u32*)(0x43000000 + 0x54)) = 5760;//overwrite hsize for storage
-   *((volatile u32*)(0x43000000 + 0xA4)) = 5760;//overwrite hsize for storage
-   //WARNING HARDCODE VDMA ADDR THIS WILL CAUSE PROBLEMS
+//   *((volatile u32*)(0x43000000 + 0x54)) = 5760;//overwrite hsize for storage
+//   *((volatile u32*)(0x43000000 + 0xA4)) = 5760;//overwrite hsize for storage
+//   //WARNING HARDCODE VDMA ADDR THIS WILL CAUSE PROBLEMS
 
 
    // Choose Video Source  ( 1. TPG or 2. onsemi VITA Camera)
