@@ -11,7 +11,7 @@ masterboard
     <sdx:systemConfigurations sdx:defaultConfiguration="masterboard">
         <sdx:configuration sdx:name="masterboard"
                            sdx:displayName="masterboard"
-                           sdx:defaultProcessorGroup="standalone_domain"
+                           sdx:defaultProcessorGroup="domain_ps7_cortexa9_0"
                            sdx:runtimes="cpp">
             <sdx:description>masterboard</sdx:description>
             <sdx:bootImages sdx:default="standard">
@@ -20,21 +20,21 @@ masterboard
                             sdx:readme="masterboard/boot/generic.readme"
                             sdx:qemuArguments="masterboard/qemu/qemu_args.txt"
                             />
-                <sdx:image sdx:name="standalone_domain"
+                <sdx:image sdx:name="domain_ps7_cortexa9_0"
                             sdx:bif="masterboard/boot/masterboard.bif"
                             sdx:readme="masterboard/boot/generic.readme"
-                            sdx:qemuArguments="masterboard/standalone_domain/qemu/qemu_args.txt"
+                            sdx:qemuArguments="masterboard/domain_ps7_cortexa9_0/qemu/qemu_args.txt"
                             />
             </sdx:bootImages>
-            <sdx:processorGroup sdx:name="standalone_domain"
-                                sdx:displayName="standalone on ps7_cortexa9_0"
+            <sdx:processorGroup sdx:name="domain_ps7_cortexa9_0"
+                                sdx:displayName="domain_ps7_cortexa9_0"
                                 sdx:cpuType="cortex-a9"
                                 sdx:cpuInstance="ps7_cortexa9_0">
                 <sdx:os sdx:name="standalone"
                         sdx:displayName="standalone"
-                        sdx:bspLibraryPaths="masterboard/standalone_domain/bsplib/lib"
-                        sdx:bspIncludePaths="masterboard/standalone_domain/bspinclude/include"
-                        sdx:bspConfig="masterboard/standalone_domain/system.mss"
+                        sdx:bspLibraryPaths="masterboard/domain_ps7_cortexa9_0/bsplib/lib"
+                        sdx:bspIncludePaths="masterboard/domain_ps7_cortexa9_0/bspinclude/include"
+                        sdx:bspConfig="masterboard/domain_ps7_cortexa9_0/system.mss"
                 />
             </sdx:processorGroup>
         </sdx:configuration>

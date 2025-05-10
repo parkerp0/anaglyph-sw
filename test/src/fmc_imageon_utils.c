@@ -138,28 +138,34 @@ int fmc_imageon_enable( camera_config_t *config )
    // Clear frame stores
    Xuint32 i;
    Xuint32 storage_size = config->uNumFrames_HdmiFrameBuffer * ((1920*1080)<<1);
-   volatile Xuint8 *pStorageMem = (Xuint32 *)config->uBaseAddr_MEM_HdmiFrameBuffer;
+   volatile Xuint8 *pStorageMem = (Xuint8 *)0x15000000;
+
 
    xil_printf("pStorageMem = %X\n\r", pStorageMem);
 
    // Frame #1 - Red pixels
-   for (i = 0; i < storage_size / config->uNumFrames_HdmiFrameBuffer; i += 3) {
-	  *pStorageMem++ = 0x00;  // Red
-	  *pStorageMem++ = 0x00;
-	  *pStorageMem++ = 0xFF;
+//   for (i = 0; i < storage_size / config->uNumFrames_HdmiFrameBuffer; i += 3) {
+//	  *pStorageMem++ = 0x00;  // Red
+//	  *pStorageMem++ = 0x00;
+//	  *pStorageMem++ = 0xFF;
+//   }
+//   // Frame #2 - Green pixels
+//   for (i = 0; i < storage_size / config->uNumFrames_HdmiFrameBuffer; i += 3) {
+//		  *pStorageMem++ = 0xFF;  // Green
+//		  *pStorageMem++ = 0x00;
+//		  *pStorageMem++ = 0x00;
+//   }
+//   // Frame #3 - Blue pixels
+//   for (i = 0; i < storage_size / config->uNumFrames_HdmiFrameBuffer; i += 3) {
+//		  *pStorageMem++ = 0x00;  // Blue
+//		  *pStorageMem++ = 0xFF;
+//		  *pStorageMem++ = 0x00;
+//   }
+
+   for(i =0; i < 1920 * 1080; i ++){
+	   pStorageMem[i] = 0x00;
    }
-   // Frame #2 - Green pixels
-   for (i = 0; i < storage_size / config->uNumFrames_HdmiFrameBuffer; i += 3) {
-		  *pStorageMem++ = 0xFF;  // Green
-		  *pStorageMem++ = 0x00;
-		  *pStorageMem++ = 0x00;
-   }
-   // Frame #3 - Blue pixels
-   for (i = 0; i < storage_size / config->uNumFrames_HdmiFrameBuffer; i += 3) {
-		  *pStorageMem++ = 0x00;  // Blue
-		  *pStorageMem++ = 0xFF;
-		  *pStorageMem++ = 0x00;
-   }
+   //memset(pStorageMem, 0x00, 1920 * 1080 * 4);//set entire frame buffer to red
 
    Xil_DCacheFlush(); // Flush Cache
 
@@ -194,6 +200,20 @@ int fmc_imageon_enable( camera_config_t *config )
       config->uBaseAddr_MEM_HdmiFrameBuffer,  // uMemAddr
       config->uNumFrames_HdmiFrameBuffer      // uNumFrames
       );
+
+   //initialize the redside vdma
+   *(volatile u32*)0x43010000 = 0x4;
+   *(volatile u32*)0x43010000 = 0x0;
+   *(volatile u32*)0x4301005C = 0x15000000;
+   *(volatile u32*)0x43010054 = 0x780;
+   *(volatile u32*)0x43010058 = 0x780;
+   *(volatile u32*)0x43010028 = 0x00000000;
+   *(volatile u32*)0x43010000 = 0x1;
+
+   *(volatile u32*)0x43010050 = 0x438;
+   //this starts the vdma run
+
+   //don't set this in the fsbl
 
 
    // Choose Video Source  ( 1. TPG or 2. onsemi VITA Camera)
