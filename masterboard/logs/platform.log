@@ -11157,3 +11157,958 @@ TRACE::2025-05-09.18:58:09::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterb
 U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
 
 TRACE::2025-05-09.18:58:09::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:51::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:51::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:51::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:52::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:52::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:52::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:52::SCWPlatform::Do not have an existing db opened. 
+TRACE::2025-05-10.12:51:57::SCWPlatform::Opened new HwDB with name design_1_wrapper
+TRACE::2025-05-10.12:51:57::SCWReader::Active system found as  masterboard
+TRACE::2025-05-10.12:51:57::SCWReader::Handling sysconfig masterboard
+TRACE::2025-05-10.12:51:57::SCWDomain::checking for install qemu data   : 
+TRACE::2025-05-10.12:51:57::SCWDomain:: Using the QEMU Data from install at  : C:/Xilinx/Vitis/2020.1/data/emulation/platforms/zynq/qemu/
+TRACE::2025-05-10.12:51:57::SCWDomain:: Using the QEMU args  from install at  : C:/Xilinx/Vitis/2020.1/data/emulation/platforms/zynq/qemu/qemu_args.txt
+TRACE::2025-05-10.12:51:57::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:57::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:57::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.12:51:57::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.12:51:57::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.12:51:57::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:57::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:57::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.12:51:57::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.12:51:57::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.12:51:57::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:57::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:57::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.12:51:57::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.12:51:57::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.12:51:57::SCWReader::Boot application domain added for zynq_fsbl
+TRACE::2025-05-10.12:51:57::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:57::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:57::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.12:51:57::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.12:51:57::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.12:51:57::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.12:51:57::SCWMssOS::DEBUG:  swdes dump  
+TRACE::2025-05-10.12:51:57::SCWMssOS::No sw design opened at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.12:51:57::SCWMssOS::mss exists loading the mss file  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.12:51:57::SCWMssOS::Opened the sw design from mss  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.12:51:57::SCWMssOS::Adding the swdes entry U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss with des name system
+TRACE::2025-05-10.12:51:57::SCWMssOS::updating the scw layer about changes
+TRACE::2025-05-10.12:51:57::SCWMssOS::Opened the sw design.  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.12:51:57::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:57::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:57::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.12:51:57::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.12:51:57::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.12:51:57::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.12:51:57::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.12:51:57::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.12:51:57::SCWMssOS:: library already available in sw design:  xilffs:4.3
+TRACE::2025-05-10.12:51:57::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:57::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:57::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.12:51:57::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.12:51:57::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.12:51:57::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.12:51:57::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.12:51:57::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.12:51:57::SCWMssOS:: library already available in sw design:  xilrsa:1.6
+TRACE::2025-05-10.12:51:57::SCWMssOS::Saving the mss changes U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.12:51:57::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2025-05-10.12:51:57::SCWMssOS::Completed writemss as part of save.
+TRACE::2025-05-10.12:51:57::SCWMssOS::Commit changes completed.
+TRACE::2025-05-10.12:51:57::SCWReader::Adding prebuilt librarypaths as   
+TRACE::2025-05-10.12:51:57::SCWReader::Adding prebuilt incpaths  as   
+TRACE::2025-05-10.12:51:57::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:57::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:57::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.12:51:58::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.12:51:58::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWReader::No isolation master present  
+TRACE::2025-05-10.12:51:58::SCWDomain::checking for install qemu data   : 
+TRACE::2025-05-10.12:51:58::SCWDomain:: Using the QEMU Data from install at  : C:/Xilinx/Vitis/2020.1/data/emulation/platforms/zynq/qemu/
+TRACE::2025-05-10.12:51:58::SCWDomain:: Using the QEMU args  from install at  : C:/Xilinx/Vitis/2020.1/data/emulation/platforms/zynq/qemu/qemu_args.txt
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.12:51:58::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.12:51:58::SCWMssOS::No sw design opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS::mss exists loading the mss file  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS::Opened the sw design from mss  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS::Adding the swdes entry U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss with des name system_0
+TRACE::2025-05-10.12:51:58::SCWMssOS::updating the scw layer about changes
+TRACE::2025-05-10.12:51:58::SCWMssOS::Opened the sw design.  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.12:51:58::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.12:51:58::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS:: library already available in sw design:  fmc_iic_sw:2.03.a
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.12:51:58::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.12:51:58::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS:: library already available in sw design:  fmc_imageon_sw:2.01.a
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.12:51:58::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.12:51:58::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS:: library already available in sw design:  fmc_ipmi_sw:2.02.a
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.12:51:58::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.12:51:58::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS:: library already available in sw design:  onsemi_vita_sw:3.3
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.12:51:58::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.12:51:58::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS:: library already available in sw design:  xilffs:4.3
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.12:51:58::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.12:51:58::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS:: library already available in sw design:  xilrsa:1.6
+TRACE::2025-05-10.12:51:58::SCWMssOS::Saving the mss changes U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2025-05-10.12:51:58::SCWMssOS::Completed writemss as part of save.
+TRACE::2025-05-10.12:51:58::SCWMssOS::Commit changes completed.
+TRACE::2025-05-10.12:51:58::SCWReader::Adding prebuilt librarypaths as   
+TRACE::2025-05-10.12:51:58::SCWReader::Adding prebuilt incpaths  as   
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.12:51:58::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.12:51:58::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.12:51:58::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.12:51:58::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.12:51:58::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.12:51:58::SCWReader::No isolation master present  
+TRACE::2025-05-10.13:34:33::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:33::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:33::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:33::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:33::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:33::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:33::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.13:34:33::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.13:34:33::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:34::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/tempdsa/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:34::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/tempdsa/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:34::SCWPlatform:: Platform location is U:/anaglyph-sw/masterboard/tempdsa
+TRACE::2025-05-10.13:34:34::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/tempdsa/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:34::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:39::SCWMssOS::Doing hw sync for the mss in domain: zynq_fsbl
+TRACE::2025-05-10.13:34:39::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:39::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.13:34:39::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.13:34:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:39::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:39::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.13:34:39::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.13:34:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:39::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:39::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:34:39::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:39::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/tempdsa/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/tempdsa/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/tempdsa/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/tempdsa
+TRACE::2025-05-10.13:34:39::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/tempdsa/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:39::SCWPlatform::update - Opened existing hwdb design_1_wrapper_1
+TRACE::2025-05-10.13:34:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:39::SCWMssOS::Doing hw sync for the mss in domain: domain_ps7_cortexa9_0
+TRACE::2025-05-10.13:34:39::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:39::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.13:34:39::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.13:34:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:39::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:39::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper
+TRACE::2025-05-10.13:34:39::SCWPlatform::Opened existing hwdb design_1_wrapper
+TRACE::2025-05-10.13:34:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:39::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:39::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:34:39::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:39::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/tempdsa/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/tempdsa/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/tempdsa/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/tempdsa
+TRACE::2025-05-10.13:34:39::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/tempdsa/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:39::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:39::SCWPlatform::update - Opened existing hwdb design_1_wrapper_1
+TRACE::2025-05-10.13:34:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:39::SCWMssOS::Saving the mss changes U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:39::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2025-05-10.13:34:39::SCWMssOS::Completed writemss as part of save.
+TRACE::2025-05-10.13:34:39::SCWMssOS::Commit changes completed.
+TRACE::2025-05-10.13:34:39::SCWMssOS::Completed hw sync for the mss in domain: zynq_fsbl
+TRACE::2025-05-10.13:34:39::SCWMssOS::Removing the swdes entry for  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:39::SCWMssOS::Saving the mss changes U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:39::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2025-05-10.13:34:39::SCWMssOS::Completed writemss as part of save.
+TRACE::2025-05-10.13:34:39::SCWMssOS::Commit changes completed.
+TRACE::2025-05-10.13:34:39::SCWMssOS::Completed hw sync for the mss in domain: domain_ps7_cortexa9_0
+TRACE::2025-05-10.13:34:39::SCWMssOS::Removing the swdes entry for  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:41::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:41::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:41::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:41::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:41::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:41::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:41::SCWPlatform::Do not have an existing db opened. 
+TRACE::2025-05-10.13:34:45::SCWPlatform::Opened new HwDB with name design_1_wrapper_2
+TRACE::2025-05-10.13:34:46::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:46::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:46::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:46::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:46::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:46::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:46::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_2
+TRACE::2025-05-10.13:34:46::SCWPlatform::Opened existing hwdb design_1_wrapper_2
+TRACE::2025-05-10.13:34:46::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:46::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:46::SCWMssOS::DEBUG:  swdes dump  
+TRACE::2025-05-10.13:34:46::SCWMssOS::No sw design opened at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:46::SCWMssOS::mss exists loading the mss file  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:46::SCWMssOS::Opened the sw design from mss  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:46::SCWMssOS::Adding the swdes entry U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss with des name system
+TRACE::2025-05-10.13:34:46::SCWMssOS::updating the scw layer about changes
+TRACE::2025-05-10.13:34:47::SCWMssOS::Opened the sw design.  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:47::SCWMssOS::Saving the mss changes U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:47::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2025-05-10.13:34:47::SCWMssOS::Completed writemss as part of save.
+TRACE::2025-05-10.13:34:47::SCWMssOS::Commit changes completed.
+TRACE::2025-05-10.13:34:47::SCWMssOS::Saving the mss changes U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:47::SCWMssOS::Adding the swdes entry, mss present, able to open swdb U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss with des name system_0
+TRACE::2025-05-10.13:34:47::SCWMssOS::Writing the mss file completed U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:47::SCWMssOS::Commit changes completed.
+TRACE::2025-05-10.13:34:47::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:47::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:47::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:47::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:47::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:47::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:47::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_2
+TRACE::2025-05-10.13:34:47::SCWPlatform::Opened existing hwdb design_1_wrapper_2
+TRACE::2025-05-10.13:34:47::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:47::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:47::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:34:47::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:47::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:47::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:47::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:47::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:47::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:47::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:47::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_2
+TRACE::2025-05-10.13:34:47::SCWPlatform::Opened existing hwdb design_1_wrapper_2
+TRACE::2025-05-10.13:34:47::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:47::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:47::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:34:47::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:47::SCWWriter::formatted JSON is {
+	"platformName":	"masterboard",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"masterboard",
+	"platHandOff":	"U:/anaglyph-hw/masterboard/masterboard-hw.xsa",
+	"platIntHandOff":	"<platformDir>/hw/masterboard-hw.xsa",
+	"deviceType":	"zynq",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"fsblExtraCompilerFlags":	"-MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard ",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"masterboard",
+	"systems":	[{
+			"systemName":	"masterboard",
+			"systemDesc":	"masterboard",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"masterboard",
+			"sysActiveDom":	"domain_ps7_cortexa9_0",
+			"sysDefaultDom":	"domain_ps7_cortexa9_0",
+			"domains":	[{
+					"domainName":	"zynq_fsbl",
+					"domainDispName":	"zynq_fsbl",
+					"domainDesc":	"FSBL Application BSP - Auto Generated.",
+					"processors":	"ps7_cortexa9_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.2",
+					"mssFile":	"",
+					"md5Digest":	"7f45d25d14cb6e210782044bc1212c0c",
+					"compatibleApp":	"zynq_fsbl",
+					"domType":	"bootDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	["xilffs:4.3", "xilrsa:1.6"],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}, {
+					"domainName":	"domain_ps7_cortexa9_0",
+					"domainDispName":	"domain_ps7_cortexa9_0",
+					"domainDesc":	"domain_ps7_cortexa9_0",
+					"processors":	"ps7_cortexa9_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"qemuArgs":	"C:/Xilinx/Vitis/2020.1/data/emulation/platforms/zynq/qemu/qemu_args.txt",
+					"qemuData":	"C:/Xilinx/Vitis/2020.1/data/emulation/platforms/zynq/qemu/",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.2",
+					"mssFile":	"",
+					"md5Digest":	"4d14529170d43cd66b2c30cf29367bed",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	["fmc_iic_sw:2.03.a", "fmc_imageon_sw:2.01.a", "fmc_ipmi_sw:2.02.a", "onsemi_vita_sw:3.3", "xilffs:4.3", "xilrsa:1.6"],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+TRACE::2025-05-10.13:34:49::SCWPlatform::Clearing the existing platform
+TRACE::2025-05-10.13:34:49::SCWSystem::Clearing the existing sysconfig
+TRACE::2025-05-10.13:34:49::SCWBDomain::clearing the fsbl build
+TRACE::2025-05-10.13:34:49::SCWMssOS::Removing the swdes entry for  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:49::SCWMssOS::Removing the swdes entry for  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:49::SCWSystem::Clearing the domains completed.
+TRACE::2025-05-10.13:34:49::SCWPlatform::Clearing the opened hw db.
+TRACE::2025-05-10.13:34:49::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:49::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:49::SCWPlatform:: Platform location is U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:49::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:49::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:49::SCWPlatform::Removing the HwDB with name U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:49::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:49::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:49::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:49::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:49::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:49::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:49::SCWPlatform::Do not have an existing db opened. 
+TRACE::2025-05-10.13:34:53::SCWPlatform::Opened new HwDB with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:53::SCWReader::Active system found as  masterboard
+TRACE::2025-05-10.13:34:53::SCWReader::Handling sysconfig masterboard
+TRACE::2025-05-10.13:34:53::SCWDomain::checking for install qemu data   : 
+TRACE::2025-05-10.13:34:53::SCWDomain:: Using the QEMU Data from install at  : C:/Xilinx/Vitis/2020.1/data/emulation/platforms/zynq/qemu/
+TRACE::2025-05-10.13:34:53::SCWDomain:: Using the QEMU args  from install at  : C:/Xilinx/Vitis/2020.1/data/emulation/platforms/zynq/qemu/qemu_args.txt
+TRACE::2025-05-10.13:34:53::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:53::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:53::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:53::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:53::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:53::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:53::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:53::SCWPlatform::Opened existing hwdb design_1_wrapper_3
+TRACE::2025-05-10.13:34:53::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:53::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:53::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:53::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:53::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:53::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:53::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:53::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:53::SCWPlatform::Opened existing hwdb design_1_wrapper_3
+TRACE::2025-05-10.13:34:53::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:53::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:53::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:53::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:53::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:53::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:53::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:53::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:53::SCWPlatform::Opened existing hwdb design_1_wrapper_3
+TRACE::2025-05-10.13:34:53::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:53::SCWReader::Boot application domain added for zynq_fsbl
+TRACE::2025-05-10.13:34:53::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:53::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:53::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:53::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:53::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:53::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:53::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:53::SCWPlatform::Opened existing hwdb design_1_wrapper_3
+TRACE::2025-05-10.13:34:53::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:53::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:53::SCWMssOS::DEBUG:  swdes dump  
+TRACE::2025-05-10.13:34:53::SCWMssOS::No sw design opened at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:53::SCWMssOS::mss exists loading the mss file  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:53::SCWMssOS::Opened the sw design from mss  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:53::SCWMssOS::Adding the swdes entry U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss with des name system
+TRACE::2025-05-10.13:34:53::SCWMssOS::updating the scw layer about changes
+TRACE::2025-05-10.13:34:54::SCWMssOS::Opened the sw design.  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Opened existing hwdb design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:54::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:34:54::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS:: library already available in sw design:  xilffs:4.3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Opened existing hwdb design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:54::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:34:54::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS:: library already available in sw design:  xilrsa:1.6
+TRACE::2025-05-10.13:34:54::SCWMssOS::Saving the mss changes U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2025-05-10.13:34:54::SCWMssOS::Completed writemss as part of save.
+TRACE::2025-05-10.13:34:54::SCWMssOS::Commit changes completed.
+TRACE::2025-05-10.13:34:54::SCWReader::Adding prebuilt librarypaths as   
+TRACE::2025-05-10.13:34:54::SCWReader::Adding prebuilt incpaths  as   
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Opened existing hwdb design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:54::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:34:54::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWReader::No isolation master present  
+TRACE::2025-05-10.13:34:54::SCWDomain::checking for install qemu data   : 
+TRACE::2025-05-10.13:34:54::SCWDomain:: Using the QEMU Data from install at  : C:/Xilinx/Vitis/2020.1/data/emulation/platforms/zynq/qemu/
+TRACE::2025-05-10.13:34:54::SCWDomain:: Using the QEMU args  from install at  : C:/Xilinx/Vitis/2020.1/data/emulation/platforms/zynq/qemu/qemu_args.txt
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Opened existing hwdb design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Opened existing hwdb design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Opened existing hwdb design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:54::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:34:54::SCWMssOS::No sw design opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS::mss exists loading the mss file  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS::Opened the sw design from mss  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS::Adding the swdes entry U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss with des name system_0
+TRACE::2025-05-10.13:34:54::SCWMssOS::updating the scw layer about changes
+TRACE::2025-05-10.13:34:54::SCWMssOS::Opened the sw design.  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Opened existing hwdb design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:54::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:34:54::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS:: library already available in sw design:  fmc_iic_sw:2.03.a
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Opened existing hwdb design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:54::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:34:54::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS:: library already available in sw design:  fmc_imageon_sw:2.01.a
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Opened existing hwdb design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:54::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:34:54::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS:: library already available in sw design:  fmc_ipmi_sw:2.02.a
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Opened existing hwdb design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:54::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:34:54::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS:: library already available in sw design:  onsemi_vita_sw:3.3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Opened existing hwdb design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:54::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:34:54::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS:: library already available in sw design:  xilffs:4.3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Opened existing hwdb design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:54::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:34:54::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS:: library already available in sw design:  xilrsa:1.6
+TRACE::2025-05-10.13:34:54::SCWMssOS::Saving the mss changes U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2025-05-10.13:34:54::SCWMssOS::Completed writemss as part of save.
+TRACE::2025-05-10.13:34:54::SCWMssOS::Commit changes completed.
+TRACE::2025-05-10.13:34:54::SCWReader::Adding prebuilt librarypaths as   
+TRACE::2025-05-10.13:34:54::SCWReader::Adding prebuilt incpaths  as   
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:34:54::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:34:54::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Opened existing hwdb design_1_wrapper_3
+TRACE::2025-05-10.13:34:54::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:34:54::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:54::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:34:54::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:34:55::SCWReader::No isolation master present  
+LOG::2025-05-10.13:37:19::SCWPlatform::Started generating the artifacts platform masterboard
+TRACE::2025-05-10.13:37:19::SCWPlatform::Sanity checking of platform is completed
+LOG::2025-05-10.13:37:25::SCWPlatform::Started generating the artifacts for system configuration masterboard
+LOG::2025-05-10.13:37:25::SCWSystem::Checking the domain zynq_fsbl
+LOG::2025-05-10.13:37:25::SCWSystem::Doing application build for :  zynq_fsbl
+TRACE::2025-05-10.13:37:25::SCWBDomain::Not a forced makefile updation, No changes are present. 
+TRACE::2025-05-10.13:37:25::SCWDomain::Skipping the build for domain :  zynq_fsbl
+LOG::2025-05-10.13:37:25::SCWSystem::Checking the domain domain_ps7_cortexa9_0
+LOG::2025-05-10.13:37:25::SCWSystem::Not a boot domain 
+LOG::2025-05-10.13:37:25::SCWSystem::Started Processing the domain domain_ps7_cortexa9_0
+TRACE::2025-05-10.13:37:25::SCWDomain::Generating domain artifcats
+TRACE::2025-05-10.13:37:25::SCWMssOS::Generating standalone artifcats
+TRACE::2025-05-10.13:37:25::SCWMssOS::Copying the qemu file from  C:/Xilinx/Vitis/2020.1/data/emulation/platforms/zynq/qemu/qemu_args.txt To U:/anaglyph-sw/masterboard/export/masterboard/sw/masterboard/qemu/
+TRACE::2025-05-10.13:37:25::SCWMssOS::Copying the qemu file from  C:/Xilinx/Vitis/2020.1/data/emulation/platforms/zynq/qemu/qemu_args.txt To U:/anaglyph-sw/masterboard/export/masterboard/sw/masterboard/domain_ps7_cortexa9_0/qemu/
+TRACE::2025-05-10.13:37:25::SCWMssOS:: Copying the user libraries. 
+TRACE::2025-05-10.13:37:25::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:37:25::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:37:25::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:37:25::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:37:25::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:37:25::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:37:25::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_3
+TRACE::2025-05-10.13:37:25::SCWPlatform::Could not get the HWDB from existing dbname
+TRACE::2025-05-10.13:37:25::SCWPlatform::Do not have an existing db opened. Attempting to open the hwDb. 
+TRACE::2025-05-10.13:37:28::SCWPlatform::Opened new HwDB with name design_1_wrapper_4
+TRACE::2025-05-10.13:37:28::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:37:28::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:37:28::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:37:28::SCWMssOS::Completed writing the mss file at U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp
+TRACE::2025-05-10.13:37:28::SCWMssOS::Mss edits present, copying mssfile into export location U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:37:28::SCWMssOS::bsp generated is upto date with the mss file. Skipping bsp generation.
+TRACE::2025-05-10.13:37:28::SCWMssOS::BSP is already built. skipping the bsp build ... 
+TRACE::2025-05-10.13:37:28::SCWDomain::Skipping the build for domain :  domain_ps7_cortexa9_0
+TRACE::2025-05-10.13:37:28::SCWMssOS::skipping the bsp build ... 
+TRACE::2025-05-10.13:37:28::SCWMssOS::Copying to export directory.
+TRACE::2025-05-10.13:37:35::SCWMssOS:: Checking if to create the Supporting Applications
+TRACE::2025-05-10.13:37:35::SCWMssOS:: No Linux domain exists, trying to generate FSBL 
+LOG::2025-05-10.13:37:35::SCWSystem::Completed Processing the domain domain_ps7_cortexa9_0
+LOG::2025-05-10.13:37:35::SCWSystem::Completed Processing the sysconfig masterboard
+LOG::2025-05-10.13:37:35::SCWPlatform::Completed generating the artifacts for system configuration masterboard
+TRACE::2025-05-10.13:37:35::SCWPlatform::Started preparing the platform 
+TRACE::2025-05-10.13:37:35::SCWSystem::Writing the bif file for system config masterboard
+TRACE::2025-05-10.13:37:35::SCWSystem::dir created 
+TRACE::2025-05-10.13:37:35::SCWSystem::Writing the bif 
+TRACE::2025-05-10.13:37:35::SCWPlatform::Started writing the spfm file 
+TRACE::2025-05-10.13:37:36::SCWPlatform::Started writing the xpfm file 
+TRACE::2025-05-10.13:37:36::SCWPlatform::Completed generating the platform
+TRACE::2025-05-10.13:37:36::SCWMssOS::Saving the mss changes U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:37:36::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2025-05-10.13:37:36::SCWMssOS::Completed writemss as part of save.
+TRACE::2025-05-10.13:37:36::SCWMssOS::Commit changes completed.
+TRACE::2025-05-10.13:37:36::SCWMssOS::Saving the mss changes U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:37:36::SCWMssOS::Found a swdesign opened with the mssfile.
+TRACE::2025-05-10.13:37:36::SCWMssOS::Completed writemss as part of save.
+TRACE::2025-05-10.13:37:36::SCWMssOS::Commit changes completed.
+TRACE::2025-05-10.13:37:36::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:37:36::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:37:36::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:37:36::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:37:36::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:37:36::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:37:36::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_4
+TRACE::2025-05-10.13:37:36::SCWPlatform::Opened existing hwdb design_1_wrapper_4
+TRACE::2025-05-10.13:37:36::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:37:36::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:37:36::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:37:36::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss
+TRACE::2025-05-10.13:37:36::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:37:36::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:37:36::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:37:36::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:37:36::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:37:36::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:37:36::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_4
+TRACE::2025-05-10.13:37:36::SCWPlatform::Opened existing hwdb design_1_wrapper_4
+TRACE::2025-05-10.13:37:36::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:37:36::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:37:36::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:37:36::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:37:36::SCWWriter::formatted JSON is {
+	"platformName":	"masterboard",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"masterboard",
+	"platHandOff":	"U:/anaglyph-hw/masterboard/masterboard-hw.xsa",
+	"platIntHandOff":	"<platformDir>/hw/masterboard-hw.xsa",
+	"deviceType":	"zynq",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"fsblExtraCompilerFlags":	"-MMD -MP       -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard ",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"masterboard",
+	"systems":	[{
+			"systemName":	"masterboard",
+			"systemDesc":	"masterboard",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"masterboard",
+			"sysActiveDom":	"domain_ps7_cortexa9_0",
+			"sysDefaultDom":	"domain_ps7_cortexa9_0",
+			"domains":	[{
+					"domainName":	"zynq_fsbl",
+					"domainDispName":	"zynq_fsbl",
+					"domainDesc":	"FSBL Application BSP - Auto Generated.",
+					"processors":	"ps7_cortexa9_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.2",
+					"mssFile":	"",
+					"md5Digest":	"7f45d25d14cb6e210782044bc1212c0c",
+					"compatibleApp":	"zynq_fsbl",
+					"domType":	"bootDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	["xilffs:4.3", "xilrsa:1.6"],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}, {
+					"domainName":	"domain_ps7_cortexa9_0",
+					"domainDispName":	"domain_ps7_cortexa9_0",
+					"domainDesc":	"domain_ps7_cortexa9_0",
+					"processors":	"ps7_cortexa9_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"qemuArgs":	"C:/Xilinx/Vitis/2020.1/data/emulation/platforms/zynq/qemu/qemu_args.txt",
+					"qemuData":	"C:/Xilinx/Vitis/2020.1/data/emulation/platforms/zynq/qemu/",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.2",
+					"mssFile":	"",
+					"md5Digest":	"4d14529170d43cd66b2c30cf29367bed",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	["fmc_iic_sw:2.03.a", "fmc_imageon_sw:2.01.a", "fmc_ipmi_sw:2.02.a", "onsemi_vita_sw:3.3", "xilffs:4.3", "xilrsa:1.6"],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+KEYINFO::2025-05-10.13:37:36::SCWPlatform::updated the xpfm file.
+TRACE::2025-05-10.13:37:36::SCWPlatform::Trying to open the hw design at U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:37:36::SCWPlatform::DSA given U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:37:36::SCWPlatform::DSA absoulate path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:37:36::SCWPlatform::DSA directory U:/anaglyph-sw/masterboard/hw
+TRACE::2025-05-10.13:37:36::SCWPlatform:: Platform Path U:/anaglyph-sw/masterboard/hw/masterboard-hw.xsa
+TRACE::2025-05-10.13:37:36::SCWPlatform:: Unique name xilinx:zed::0.0
+TRACE::2025-05-10.13:37:36::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_4
+TRACE::2025-05-10.13:37:36::SCWPlatform::Opened existing hwdb design_1_wrapper_4
+TRACE::2025-05-10.13:37:36::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2025-05-10.13:37:36::SCWMssOS::Checking the sw design at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss
+TRACE::2025-05-10.13:37:36::SCWMssOS::DEBUG:  swdes dump  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss|system_0||
+U:/anaglyph-sw/masterboard/zynq_fsbl/zynq_fsbl_bsp/system.mss|system||
+
+TRACE::2025-05-10.13:37:36::SCWMssOS::Sw design exists and opened at  U:/anaglyph-sw/masterboard/ps7_cortexa9_0/domain_ps7_cortexa9_0/bsp/system.mss

@@ -169,6 +169,8 @@ int fmc_imageon_enable( camera_config_t *config )
 
    Xil_DCacheFlush(); // Flush Cache
 
+   *(volatile u32*)0x40000000 = 0x1;//start combination component
+
    // Initialize Output Side of AXI VDMA
    xil_printf( "Video DMA (Output Side) Initialization ...\n\r" );
    vfb_common_init(
