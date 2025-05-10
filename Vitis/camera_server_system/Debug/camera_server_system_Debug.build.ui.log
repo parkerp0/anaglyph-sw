@@ -1,10 +1,0 @@
-2025-05-08T20:03:21.0537700255-20:03:21 **** Build of configuration Debug for project camera_server_system ****
-000-make all 
-000-Generating bif file for the system project
-000-generate_system_bif.bat 59746 U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/design_1_wrapper.xpfm domain_ps7_cortexa9_0 U:/anaglyph-sw/Vitis/camera_server_system/Debug/system.bif
-000-sdcard_gen --xpfm U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/design_1_wrapper.xpfm --sys_config design_1_wrapper --bif U:/anaglyph-sw/Vitis/camera_server_system/Debug/system.bif --bitstream U:/anaglyph-sw/Vitis/camera_server/_ide/bitstream/design_1_wrapper.bit --elf U:/anaglyph-sw/Vitis/camera_server/Debug/camera_server.elf,ps7_cortexa9_0
-000-ELF does not exist: U:/anaglyph-sw/Vitis/camera_server/Debug/camera_server.elf
-000/camera_server_system/Debug0-1-1make: *** [makefile:39: package] Error 12-make: *** [makefile:39: package] Error 1
-00255-
-20:03:25 Build Finished (took 4s.65ms)
-
