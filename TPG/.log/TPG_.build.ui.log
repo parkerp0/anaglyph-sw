@@ -1,20 +1,2 @@
-2025-05-06T14:41:46.837212800255-14:41:46 **** Build of project TPG ****
-000-buildplatform.bat 54409 TPG  
-000-XSDB Server Channel: tcfchan#5
-000-No Platform exists with name:  TPG
-000-    invoked from within
-000-"::tcf::eval -progress {apply {{msg} {puts $msg}}} {tcf_send_command tcfchan#0 xsdb eval s es {{platform active TPG; platform generate }}}"
-000-    (procedure "::tcf::send_command" line 4)
-000-    invoked from within
-000-"tcf send_command $::xsdb::curchan xsdb eval s es [list "platform active $PLATFORM_NAME; platform generate $target"]"
-000-    invoked from within
-000-"if { $iswindows == 1 } {    
-000-
-000-    set XSDB_PORT [lindex $argv 0]
-000-    set PLATFORM_NAME [lindex $argv 1]
-000-    set arglen [llength $argv]
-000-    set lastind..."
-000-    (file "C:/Xilinx/Vitis/2020.1\scripts\vitis\util\buildplatform.tcl" line 11)
-00255-
-14:41:47 Build Finished (took 940ms)
+2025-05-06T16:45:07.7319709000-Nothing to build in platform 'TPG'
 

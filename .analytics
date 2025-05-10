@@ -1,0 +1,25 @@
+timestamp=[2025-05-06 15:05:46], mode=WORKBENCH_START, duration=0:00:06.738, duration_ms=6738, data={}
+timestamp=[2025-05-06 15:05:46], mode=WORKBENCH_UI_INIT, duration=0:00:00.228, duration_ms=228, data={editors_count=0, platform_editors_count=0, projects_count=0, platform_projects_count=0, active_platform_editor=false, projects=}
+timestamp=[2025-05-06 15:05:48], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:01.695, duration_ms=1695, data={}
+timestamp=[2025-05-06 15:39:27], mode=PLATFORM_GENERATION, duration=0:00:17.380, duration_ms=17380, data={name=TPG}
+timestamp=[2025-05-06 15:39:32], mode=BUILD, duration=0:00:04.189, duration_ms=4189, data={name=MP2-TPG, configuration=Debug, clean_build=true}
+timestamp=[2025-05-06 15:40:32], mode=PLATFORM_GENERATION, duration=0:00:16.949, duration_ms=16949, data={name=TPG}
+timestamp=[2025-05-06 15:42:31], mode=PLATFORM_GENERATION, duration=0:01:32.000, duration_ms=92000, data={name=TPG}
+timestamp=[2025-05-06 15:42:44], mode=BUILD, duration=0:00:05.831, duration_ms=5831, data={name=MP2-TPG, configuration=Debug, clean_build=false}
+timestamp=[2025-05-06 16:05:15], mode=BUILD, duration=0:00:03.354, duration_ms=3354, data={name=MP2-TPG, configuration=Debug, clean_build=false}
+timestamp=[2025-05-06 16:05:24], mode=BUILD, duration=0:00:00.962, duration_ms=962, data={name=MP2-TPG, configuration=Debug, clean_build=false}
+timestamp=[2025-05-06 16:06:05], mode=BUILD, duration=0:00:03.399, duration_ms=3399, data={name=MP2-TPG, configuration=Debug, clean_build=false}
+timestamp=[2025-05-06 16:10:51], mode=BUILD, duration=0:00:02.447, duration_ms=2447, data={name=MP2-TPG, configuration=Debug, clean_build=false}
+timestamp=[2025-05-06 16:17:55], mode=BUILD, duration=0:00:02.593, duration_ms=2593, data={name=MP2-TPG, configuration=Debug, clean_build=false}
+timestamp=[2025-05-06 16:18:17], mode=BUILD, duration=0:00:02.850, duration_ms=2850, data={name=MP2-TPG, configuration=Debug, clean_build=false}
+timestamp=[2025-05-06 16:19:08], mode=BUILD, duration=0:00:02.593, duration_ms=2593, data={name=MP2-TPG, configuration=Debug, clean_build=false}
+timestamp=[2025-05-06 16:19:41], mode=BUILD, duration=0:00:03.115, duration_ms=3115, data={name=MP2-TPG, configuration=Debug, clean_build=false}
+timestamp=[2025-05-06 16:20:07], mode=BUILD, duration=0:00:04.590, duration_ms=4590, data={name=MP2-TPG, configuration=Debug, clean_build=false}
+timestamp=[2025-05-06 16:22:25], mode=BUILD, duration=0:00:05.007, duration_ms=5007, data={name=MP2-TPG, configuration=Debug, clean_build=false}
+timestamp=[2025-05-06 16:41:08], mode=BUILD, duration=0:00:02.412, duration_ms=2412, data={name=MP2-TPG, configuration=Debug, clean_build=false}
+timestamp=[2025-05-06 16:43:22], mode=BUILD, duration=0:00:02.550, duration_ms=2550, data={name=MP2-TPG, configuration=Debug, clean_build=false}
+timestamp=[2025-05-06 16:44:32], mode=BUILD, duration=0:00:02.969, duration_ms=2969, data={name=MP2-TPG, configuration=Debug, clean_build=false}
+timestamp=[2025-05-06 16:45:10], mode=BUILD, duration=0:00:02.377, duration_ms=2377, data={name=MP2-TPG, configuration=Debug, clean_build=false}
+timestamp=[2025-05-07 14:20:44], mode=WORKBENCH_START, duration=0:00:06.848, duration_ms=6848, data={}
+timestamp=[2025-05-07 14:20:44], mode=WORKBENCH_UI_INIT, duration=0:00:00.407, duration_ms=407, data={editors_count=1, platform_editors_count=0, projects_count=4, platform_projects_count=1, active_platform_editor=false, projects=MP2-TPG,MP2-TPG_system,RemoteSystemsTempFiles,TPG}
+timestamp=[2025-05-07 14:20:44], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.082, duration_ms=82, data={}

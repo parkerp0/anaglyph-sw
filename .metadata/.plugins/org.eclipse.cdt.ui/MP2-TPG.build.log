@@ -1,0 +1,72 @@
+16:45:07 **** Incremental Build of configuration Debug for project MP2-TPG ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/camera_app.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/camera_app.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/TPG/export/TPG/sw/TPG/standalone_domain/bspinclude/include -MMD -MP -MF"src/camera_app.d" -MT"src/camera_app.o" -o "src/camera_app.o" "../src/camera_app.c"
+In file included from ../src/camera_app.h:23,
+                 from ../src/camera_app.c:19:
+U:/anaglyph-sw/TPG/export/TPG/sw/TPG/standalone_domain/bspinclude/include/xbasic_types.h:98:2: warning: #warning The xbasics_type.h file is deprecated and users should use xil_types.h and xil_assert. [-Wcpp]
+   98 | #warning  The xbasics_type.h file is deprecated and users should use xil_types.h and xil_assert.
+      |  ^~~~~~~
+U:/anaglyph-sw/TPG/export/TPG/sw/TPG/standalone_domain/bspinclude/include/xbasic_types.h:99:2: warning: #warning Please refer the Standalone BSP UG647 for further details [-Wcpp]
+   99 | #warning  Please refer the Standalone BSP UG647 for further details
+      |  ^~~~~~~
+In file included from ../src/camera_app.h:27,
+                 from ../src/camera_app.c:19:
+U:/anaglyph-sw/TPG/export/TPG/sw/TPG/standalone_domain/bspinclude/include/fmc_iic.h:3:1: warning: multi-line comment [-Wcomment]
+    3 | //     /     \
+      | ^
+In file included from ../src/camera_app.h:29,
+                 from ../src/camera_app.c:19:
+U:/anaglyph-sw/TPG/export/TPG/sw/TPG/standalone_domain/bspinclude/include/fmc_imageon.h:3:1: warning: multi-line comment [-Wcomment]
+    3 | //     /     \
+      | ^
+In file included from U:/anaglyph-sw/TPG/export/TPG/sw/TPG/standalone_domain/bspinclude/include/fmc_imageon.h:78,
+                 from ../src/camera_app.h:29,
+                 from ../src/camera_app.c:19:
+U:/anaglyph-sw/TPG/export/TPG/sw/TPG/standalone_domain/bspinclude/include/fmc_iic.h:3:1: warning: multi-line comment [-Wcomment]
+    3 | //     /     \
+      | ^
+In file included from ../src/camera_app.h:30,
+                 from ../src/camera_app.c:19:
+U:/anaglyph-sw/TPG/export/TPG/sw/TPG/standalone_domain/bspinclude/include/onsemi_vita_sw.h:3:1: warning: multi-line comment [-Wcomment]
+    3 | //     /     \
+      | ^
+../src/camera_app.c: In function 'ethernet_enable':
+../src/camera_app.c:173:29: error: assignment to expression with array type
+  173 |   *(&rx_descripters + next) = buff_q_bar;
+      |                             ^
+../src/camera_app.c:193:21: warning: overflow in conversion from 'long long int' to 'long int' changes value from '43838865410' to '889192450' [-Woverflow]
+  193 |  long destination = 0x000A35000002;
+      |                     ^~~~~~~~~~~~~~
+../src/camera_app.c:194:16: warning: overflow in conversion from 'long long int' to 'long int' changes value from '43838865409' to '889192449' [-Woverflow]
+  194 |  long source = 0x000A35000001;
+      |                ^~~~~~~~~~~~~~
+../src/camera_app.c: In function 'camera_loop':
+../src/camera_app.c:369:11: warning: passing argument 1 of 'memcpy' discards 'volatile' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  369 |    memcpy(pMM2S_Mem,pS2MM_Mem,1920 * 1080 * 2);
+      |           ^~~~~~~~~
+In file included from U:/anaglyph-sw/TPG/export/TPG/sw/TPG/standalone_domain/bspinclude/include/xil_printf.h:9,
+                 from ../src/camera_app.h:25,
+                 from ../src/camera_app.c:19:
+c:\xilinx\vitis\2020.1\gnu\aarch32\nt\gcc-arm-none-eabi\aarch32-xilinx-eabi\usr\include\string.h:31:9: note: expected 'void * restrict' but argument is of type 'volatile Xuint16 *' {aka 'volatile short unsigned int *'}
+   31 | void *  memcpy (void *__restrict, const void *__restrict, size_t);
+      |         ^~~~~~
+../src/camera_app.c:369:21: warning: passing argument 2 of 'memcpy' discards 'volatile' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  369 |    memcpy(pMM2S_Mem,pS2MM_Mem,1920 * 1080 * 2);
+      |                     ^~~~~~~~~
+In file included from U:/anaglyph-sw/TPG/export/TPG/sw/TPG/standalone_domain/bspinclude/include/xil_printf.h:9,
+                 from ../src/camera_app.h:25,
+                 from ../src/camera_app.c:19:
+c:\xilinx\vitis\2020.1\gnu\aarch32\nt\gcc-arm-none-eabi\aarch32-xilinx-eabi\usr\include\string.h:31:9: note: expected 'const void * restrict' but argument is of type 'volatile Xuint16 *' {aka 'volatile short unsigned int *'}
+   31 | void *  memcpy (void *__restrict, const void *__restrict, size_t);
+      |         ^~~~~~
+'Finished building: ../src/camera_app.c'
+' '
+
+16:45:09 Build Finished (took 2s.25ms)
+

@@ -1,0 +1,230 @@
+20:03:09 **** Build of configuration Debug for project camera_server ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/helloworld.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+'Finished building: ../src/helloworld.c'
+' '
+'Building file: ../src/platform.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"src/platform.d" -MT"src/platform.o" -o "src/platform.o" "../src/platform.c"
+'Finished building: ../src/platform.c'
+' '
+'Building file: ../MP-3/src/camera_app.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/camera_app.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/camera_app.d" -MT"MP-3/src/camera_app.o" -o "MP-3/src/camera_app.o" "../MP-3/src/camera_app.c"
+In file included from ../MP-3/src/camera_app.h:23,
+                 from ../MP-3/src/camera_app.c:19:
+U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include/xbasic_types.h:98:2: warning: #warning The xbasics_type.h file is deprecated and users should use xil_types.h and xil_assert. [-Wcpp]
+   98 | #warning  The xbasics_type.h file is deprecated and users should use xil_types.h and xil_assert.
+      |  ^~~~~~~
+U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include/xbasic_types.h:99:2: warning: #warning Please refer the Standalone BSP UG647 for further details [-Wcpp]
+   99 | #warning  Please refer the Standalone BSP UG647 for further details
+      |  ^~~~~~~
+In file included from ../MP-3/src/camera_app.c:19:
+../MP-3/src/camera_app.h:27:10: fatal error: fmc_iic.h: No such file or directory
+   27 | #include "fmc_iic.h"
+      |          ^~~~~~~~~~~
+compilation terminated.
+'Finished building: ../MP-3/src/camera_app.c'
+' '
+'Building file: ../MP-3/src/fmc_imageon_utils.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/fmc_imageon_utils.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/fmc_imageon_utils.d" -MT"MP-3/src/fmc_imageon_utils.o" -o "MP-3/src/fmc_imageon_utils.o" "../MP-3/src/fmc_imageon_utils.c"
+In file included from ../MP-3/src/camera_app.h:23,
+                 from ../MP-3/src/fmc_imageon_utils.c:18:
+U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include/xbasic_types.h:98:2: warning: #warning The xbasics_type.h file is deprecated and users should use xil_types.h and xil_assert. [-Wcpp]
+   98 | #warning  The xbasics_type.h file is deprecated and users should use xil_types.h and xil_assert.
+      |  ^~~~~~~
+U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include/xbasic_types.h:99:2: warning: #warning Please refer the Standalone BSP UG647 for further details [-Wcpp]
+   99 | #warning  Please refer the Standalone BSP UG647 for further details
+      |  ^~~~~~~
+In file included from ../MP-3/src/fmc_imageon_utils.c:18:
+../MP-3/src/camera_app.h:27:10: fatal error: fmc_iic.h: No such file or directory
+   27 | #include "fmc_iic.h"
+      |          ^~~~~~~~~~~
+compilation terminated.
+'Finished building: ../MP-3/src/fmc_imageon_utils.c'
+' '
+'Building file: ../MP-3/src/fsbl_handoff.S'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/fsbl_handoff.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/fsbl_handoff.d" -MT"MP-3/src/fsbl_handoff.o" -o "MP-3/src/fsbl_handoff.o" "../MP-3/src/fsbl_handoff.S"
+'Finished building: ../MP-3/src/fsbl_handoff.S'
+' '
+'Building file: ../MP-3/src/fsbl_hooks.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/fsbl_hooks.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/fsbl_hooks.d" -MT"MP-3/src/fsbl_hooks.o" -o "MP-3/src/fsbl_hooks.o" "../MP-3/src/fsbl_hooks.c"
+In file included from ../MP-3/src/camera_app.h:23,
+                 from ../MP-3/src/fsbl_hooks.c:31:
+U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include/xbasic_types.h:98:2: warning: #warning The xbasics_type.h file is deprecated and users should use xil_types.h and xil_assert. [-Wcpp]
+   98 | #warning  The xbasics_type.h file is deprecated and users should use xil_types.h and xil_assert.
+      |  ^~~~~~~
+U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include/xbasic_types.h:99:2: warning: #warning Please refer the Standalone BSP UG647 for further details [-Wcpp]
+   99 | #warning  Please refer the Standalone BSP UG647 for further details
+      |  ^~~~~~~
+In file included from ../MP-3/src/fsbl_hooks.c:31:
+../MP-3/src/camera_app.h:27:10: fatal error: fmc_iic.h: No such file or directory
+   27 | #include "fmc_iic.h"
+      |          ^~~~~~~~~~~
+compilation terminated.
+'Finished building: ../MP-3/src/fsbl_hooks.c'
+' '
+'Building file: ../MP-3/src/image_mover.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/image_mover.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/image_mover.d" -MT"MP-3/src/image_mover.o" -o "MP-3/src/image_mover.o" "../MP-3/src/image_mover.c"
+'Finished building: ../MP-3/src/image_mover.c'
+' '
+'Building file: ../MP-3/src/main.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/main.d" -MT"MP-3/src/main.o" -o "MP-3/src/main.o" "../MP-3/src/main.c"
+In file included from ../MP-3/src/main.c:115:
+U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include/xtime_l.h:65:9: note: #pragma message: For the sleep routines, Global timer is being used
+   65 | #pragma message ("For the sleep routines, Global timer is being used")
+      |         ^~~~~~~
+'Finished building: ../MP-3/src/main.c'
+' '
+'Building file: ../MP-3/src/md5.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/md5.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/md5.d" -MT"MP-3/src/md5.o" -o "MP-3/src/md5.o" "../MP-3/src/md5.c"
+'Finished building: ../MP-3/src/md5.c'
+' '
+'Building file: ../MP-3/src/nand.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/nand.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/nand.d" -MT"MP-3/src/nand.o" -o "MP-3/src/nand.o" "../MP-3/src/nand.c"
+'Finished building: ../MP-3/src/nand.c'
+' '
+'Building file: ../MP-3/src/nor.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/nor.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/nor.d" -MT"MP-3/src/nor.o" -o "MP-3/src/nor.o" "../MP-3/src/nor.c"
+'Finished building: ../MP-3/src/nor.c'
+' '
+'Building file: ../MP-3/src/pcap.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/pcap.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/pcap.d" -MT"MP-3/src/pcap.o" -o "MP-3/src/pcap.o" "../MP-3/src/pcap.c"
+In file included from ../MP-3/src/pcap.c:78:
+U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include/xtime_l.h:65:9: note: #pragma message: For the sleep routines, Global timer is being used
+   65 | #pragma message ("For the sleep routines, Global timer is being used")
+      |         ^~~~~~~
+'Finished building: ../MP-3/src/pcap.c'
+' '
+'Building file: ../MP-3/src/ps7_init.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/ps7_init.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/ps7_init.d" -MT"MP-3/src/ps7_init.o" -o "MP-3/src/ps7_init.o" "../MP-3/src/ps7_init.c"
+'Finished building: ../MP-3/src/ps7_init.c'
+' '
+'Building file: ../MP-3/src/qspi.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/qspi.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/qspi.d" -MT"MP-3/src/qspi.o" -o "MP-3/src/qspi.o" "../MP-3/src/qspi.c"
+'Finished building: ../MP-3/src/qspi.c'
+' '
+'Building file: ../MP-3/src/rsa.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/rsa.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/rsa.d" -MT"MP-3/src/rsa.o" -o "MP-3/src/rsa.o" "../MP-3/src/rsa.c"
+'Finished building: ../MP-3/src/rsa.c'
+' '
+'Building file: ../MP-3/src/sd.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/sd.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/sd.d" -MT"MP-3/src/sd.o" -o "MP-3/src/sd.o" "../MP-3/src/sd.c"
+../MP-3/src/sd.c:40:10: fatal error: ff.h: No such file or directory
+   40 | #include "ff.h"
+      |          ^~~~~~
+compilation terminated.
+'Finished building: ../MP-3/src/sd.c'
+' '
+'Building file: ../MP-3/src/video_detector.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/video_detector.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/video_detector.d" -MT"MP-3/src/video_detector.o" -o "MP-3/src/video_detector.o" "../MP-3/src/video_detector.c"
+In file included from ../MP-3/src/camera_app.h:23,
+                 from ../MP-3/src/video_detector.c:19:
+U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include/xbasic_types.h:98:2: warning: #warning The xbasics_type.h file is deprecated and users should use xil_types.h and xil_assert. [-Wcpp]
+   98 | #warning  The xbasics_type.h file is deprecated and users should use xil_types.h and xil_assert.
+      |  ^~~~~~~
+U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include/xbasic_types.h:99:2: warning: #warning Please refer the Standalone BSP UG647 for further details [-Wcpp]
+   99 | #warning  Please refer the Standalone BSP UG647 for further details
+      |  ^~~~~~~
+In file included from ../MP-3/src/video_detector.c:19:
+../MP-3/src/camera_app.h:27:10: fatal error: fmc_iic.h: No such file or directory
+   27 | #include "fmc_iic.h"
+      |          ^~~~~~~~~~~
+compilation terminated.
+'Finished building: ../MP-3/src/video_detector.c'
+' '
+'Building file: ../MP-3/src/video_frame_buffer.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/video_frame_buffer.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/video_frame_buffer.d" -MT"MP-3/src/video_frame_buffer.o" -o "MP-3/src/video_frame_buffer.o" "../MP-3/src/video_frame_buffer.c"
+In file included from ../MP-3/src/camera_app.h:23,
+                 from ../MP-3/src/video_frame_buffer.c:19:
+U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include/xbasic_types.h:98:2: warning: #warning The xbasics_type.h file is deprecated and users should use xil_types.h and xil_assert. [-Wcpp]
+   98 | #warning  The xbasics_type.h file is deprecated and users should use xil_types.h and xil_assert.
+      |  ^~~~~~~
+U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include/xbasic_types.h:99:2: warning: #warning Please refer the Standalone BSP UG647 for further details [-Wcpp]
+   99 | #warning  Please refer the Standalone BSP UG647 for further details
+      |  ^~~~~~~
+In file included from ../MP-3/src/video_frame_buffer.c:19:
+../MP-3/src/camera_app.h:27:10: fatal error: fmc_iic.h: No such file or directory
+   27 | #include "fmc_iic.h"
+      |          ^~~~~~~~~~~
+compilation terminated.
+'Finished building: ../MP-3/src/video_frame_buffer.c'
+' '
+'Building file: ../MP-3/src/video_generator.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/video_generator.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/video_generator.d" -MT"MP-3/src/video_generator.o" -o "MP-3/src/video_generator.o" "../MP-3/src/video_generator.c"
+In file included from ../MP-3/src/camera_app.h:23,
+                 from ../MP-3/src/video_generator.c:19:
+U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include/xbasic_types.h:98:2: warning: #warning The xbasics_type.h file is deprecated and users should use xil_types.h and xil_assert. [-Wcpp]
+   98 | #warning  The xbasics_type.h file is deprecated and users should use xil_types.h and xil_assert.
+      |  ^~~~~~~
+U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include/xbasic_types.h:99:2: warning: #warning Please refer the Standalone BSP UG647 for further details [-Wcpp]
+   99 | #warning  Please refer the Standalone BSP UG647 for further details
+      |  ^~~~~~~
+In file included from ../MP-3/src/video_generator.c:19:
+../MP-3/src/camera_app.h:27:10: fatal error: fmc_iic.h: No such file or directory
+   27 | #include "fmc_iic.h"
+      |          ^~~~~~~~~~~
+compilation terminated.
+'Finished building: ../MP-3/src/video_generator.c'
+' '
+'Building file: ../MP-3/src/video_resolution.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"MP-3/src/video_resolution.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include -MMD -MP -MF"MP-3/src/video_resolution.d" -MT"MP-3/src/video_resolution.o" -o "MP-3/src/video_resolution.o" "../MP-3/src/video_resolution.c"
+In file included from ../MP-3/src/camera_app.h:23,
+                 from ../MP-3/src/video_resolution.c:18:
+U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include/xbasic_types.h:98:2: warning: #warning The xbasics_type.h file is deprecated and users should use xil_types.h and xil_assert. [-Wcpp]
+   98 | #warning  The xbasics_type.h file is deprecated and users should use xil_types.h and xil_assert.
+      |  ^~~~~~~
+U:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bspinclude/include/xbasic_types.h:99:2: warning: #warning Please refer the Standalone BSP UG647 for further details [-Wcpp]
+   99 | #warning  Please refer the Standalone BSP UG647 for further details
+      |  ^~~~~~~
+In file included from ../MP-3/src/video_resolution.c:18:
+../MP-3/src/camera_app.h:27:10: fatal error: fmc_iic.h: No such file or directory
+   27 | #include "fmc_iic.h"
+      |          ^~~~~~~~~~~
+compilation terminated.
+'Finished building: ../MP-3/src/video_resolution.c'
+' '
+'Building target: camera_server.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LU:/anaglyph-sw/Vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/domain_ps7_cortexa9_0/bsplib/lib -o "camera_server.elf"  ./src/helloworld.o ./src/platform.o  ./MP-3/src/camera_app.o ./MP-3/src/fmc_imageon_utils.o ./MP-3/src/fsbl_handoff.o ./MP-3/src/fsbl_hooks.o ./MP-3/src/image_mover.o ./MP-3/src/main.o ./MP-3/src/md5.o ./MP-3/src/nand.o ./MP-3/src/nor.o ./MP-3/src/pcap.o ./MP-3/src/ps7_init.o ./MP-3/src/qspi.o ./MP-3/src/rsa.o ./MP-3/src/sd.o ./MP-3/src/video_detector.o ./MP-3/src/video_frame_buffer.o ./MP-3/src/video_generator.o ./MP-3/src/video_resolution.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+arm-xilinx-eabi-gcc.exe: error: ./MP-3/src/camera_app.o: No such file or directory
+arm-xilinx-eabi-gcc.exe: error: ./MP-3/src/fmc_imageon_utils.o: No such file or directory
+arm-xilinx-eabi-gcc.exe: error: ./MP-3/src/fsbl_hooks.o: No such file or directory
+arm-xilinx-eabi-gcc.exe: error: ./MP-3/src/sd.o: No such file or directory
+arm-xilinx-eabi-gcc.exe: error: ./MP-3/src/video_detector.o: No such file or directory
+arm-xilinx-eabi-gcc.exe: error: ./MP-3/src/video_frame_buffer.o: No such file or directory
+arm-xilinx-eabi-gcc.exe: error: ./MP-3/src/video_generator.o: No such file or directory
+arm-xilinx-eabi-gcc.exe: error: ./MP-3/src/video_resolution.o: No such file or directory
+'Finished building target: camera_server.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size camera_server.elf  |tee "camera_server.elf.size"
+arm-none-eabi-size: 'camera_server.elf': No such file
+'Finished building: camera_server.elf.size'
+' '
+
+20:03:14 Build Finished (took 5s.533ms)
+
